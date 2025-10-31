@@ -1,0 +1,60 @@
+## Ignore Visual Studio and .NET build files
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.log
+*.vs/
+.vscode/
+.idea/
+
+## Ignore build results
+*.dll
+*.exe
+*.pdb
+*.mdb
+
+## Ignore test results
+TestResult*/
+[TestResults]/
+
+## Ignore user-specific files
+*.rsuser
+*.userprefs
+
+## Ignore packages
+*.nupkg
+packages/
+.nuget/
+project.lock.json
+
+## Ignore backups and temp
+*.bak
+*.tmp
+*.temp
+*.old
+
+## Ignore publish outputs
+publish/
+dist/
+artifacts/
+
+## Ignore OS-specific junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+## Ignore Rider/JetBrains
+*.iml
+*.ipr
+*.iws
+.idea/
+
+## Ignore Visual Studio Code settings
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
