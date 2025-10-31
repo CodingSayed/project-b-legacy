@@ -1,0 +1,72 @@
+[
+  {
+    "TableId": 1,
+    "EmailAddress": "",
+    "Dishes": [
+    ],
+    "Open": true
+  },
+  {
+    "TableId": 2,
+    "EmailAddress": "",
+    "Dishes": [
+    ],
+    "Open": true
+  },
+  {
+    "TableId": 3,
+    "EmailAddress": "",
+    "Dishes": [
+    ],
+    "Open": true
+  },
+  {
+    "TableId": 4,
+    "EmailAddress": "",
+    "Dishes": [
+    ],
+    "Open": true
+  },
+  {
+    "TableId": 5,
+    "EmailAddress": "",
+    "Dishes": [
+    ],
+    "Open": true
+  },
+  {
+    "TableId": 6,
+    "EmailAddress": "",
+    "Dishes": [
+    ],
+    "Open": true
+  },
+  {
+    "TableId": 7,
+    "EmailAddress": "",
+    "Dishes": [
+    ],
+    "Open": true
+  },
+  {
+    "TableId": 8,
+    "EmailAddress": "",
+    "Dishes": [
+    ],
+    "Open": true
+  },
+  {
+    "TableId": 9,
+    "EmailAddress": "",
+    "Dishes": [
+    ],
+    "Open": true
+  },
+  {
+    "TableId": 10,
+    "EmailAddress": "",
+    "Dishes": [
+    ],
+    "Open": true
+  }
+]

@@ -1,0 +1,163 @@
+[
+  {
+    "Id": 1,
+    "Category": "Vis",
+    "Type": "Tonijn",
+    "Name": "Gegrilde tonijn met salsa van tomaten en koriander",
+    "Price": 21
+  },
+  {
+    "Id": 2,
+    "Category": "Vis",
+    "Type": "Tonijn",
+    "Name": "Carpaccio van tonijn met rucola en Parmezaanse kaas",
+    "Price": 19
+  },
+  {
+    "Id": 3,
+    "Category": "Vis",
+    "Type": "Tonijn",
+    "Name": "Gegrilde tonijn met mango- en papajadobbelsteentjes",
+    "Price": 17
+  },
+  {
+    "Id": 4,
+    "Category": "Vis",
+    "Type": "Makreel",
+    "Name": "Makreel met aubergine uit de oven",
+    "Price": 15
+  },
+  {
+    "Id": 5,
+    "Category": "Vis",
+    "Type": "Makreel",
+    "Name": "Gerookte makreel",
+    "Price": 8
+  },
+  {
+    "Id": 6,
+    "Category": "Vis",
+    "Type": "Makreel",
+    "Name": "Makreel met rijst",
+    "Price": 12
+  },
+  {
+    "Id": 7,
+    "Category": "Vis",
+    "Type": "Zalm",
+    "Name": "Zalm sushi",
+    "Price": 33
+  },
+  {
+    "Id": 8,
+    "Category": "Vis",
+    "Type": "Zalm",
+    "Name": "Gerookte zalm",
+    "Price": 11
+  },
+  {
+    "Id": 9,
+    "Category": "Vis",
+    "Type": "Zalm",
+    "Name": "Zalmplaat",
+    "Price": 22
+  },
+  {
+    "Id": 10,
+    "Category": "Vlees",
+    "Type": "Kip",
+    "Name": "Kip pesto",
+    "Price": 8
+  },
+  {
+    "Id": 11,
+    "Category": "Vlees",
+    "Type": "Kip",
+    "Name": "Kip tandoori",
+    "Price": 17
+  },
+  {
+    "Id": 12,
+    "Category": "Vlees",
+    "Type": "Kip",
+    "Name": "Friet hete kip",
+    "Price": 10
+  },
+  {
+    "Id": 13,
+    "Category": "Vlees",
+    "Type": "Rund",
+    "Name": "AH Rundergehakt",
+    "Price": 4
+  },
+  {
+    "Id": 14,
+    "Category": "Vlees",
+    "Type": "Rund",
+    "Name": "Verse Rund met saus",
+    "Price": 20
+  },
+  {
+    "Id": 15,
+    "Category": "Vegetarisch",
+    "Type": "Tofu",
+    "Name": "Pittige noedelroerbak met broccoli en teriyakitofu",
+    "Price": 44
+  },
+  {
+    "Id": 16,
+    "Category": "Vegetarisch",
+    "Type": "Tofu",
+    "Name": "Noedelsoep met spicy tofu en paddenstoelen",
+    "Price": 22
+  },
+  {
+    "Id": 17,
+    "Category": "Vegetarisch",
+    "Type": "Tofu",
+    "Name": "Tofuburger",
+    "Price": 10
+  },
+  {
+    "Id": 18,
+    "Category": "Vegetarisch",
+    "Type": "Tempeh",
+    "Name": "Tempeh Manis",
+    "Price": 21
+  },
+  {
+    "Id": 19,
+    "Category": "Vegetarisch",
+    "Type": "Tempeh",
+    "Name": "Tempehspiesjes",
+    "Price": 9
+  },
+  {
+    "Id": 20,
+    "Category": "Vegetarisch",
+    "Type": "Tempeh",
+    "Name": "Tempeh sate met tomatenjam",
+    "Price": 12
+  },
+  {
+    "Id": 21,
+    "Category": "Vegetarisch",
+    "Type": "Soja",
+    "Name": "Soja met broccoli",
+    "Price": 16
+  },
+  {
+    "Id": 22,
+    "Category": "Vegetarisch",
+    "Type": "Soja",
+    "Name": "Sojaschotel met friet",
+    "Price": 20
+  },
+  {
+    "Id": 23,
+    "Category": "Vegetarisch",
+    "Type": "Soja",
+    "Name": "Sojaspiesjes",
+    "Price": 14
+  }
+]
